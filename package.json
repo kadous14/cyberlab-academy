@@ -1,0 +1,8 @@
+{
+  "name": "cyberlab-academy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A safe, beginner-friendly ethical cybersecurity learning platform",
+  "scripts": { "start": "node server.js", "dev": "node server.js" },
+  "engines": { "node": ">=18" }
+}
