@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn ethical cybersecurity through safe lessons, simulated labs and CTF challenges.">
+  <title>CyberLab Academy</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brandmark">⌘</span> CYBER<span>LAB</span></a><nav><a href="#paths">Learning paths</a><a href="#terminal">Terminal</a><a href="#challenges">Challenges</a><button id="authButton" class="outline">Sign in</button></nav></header>
+<main>
+<section class="hero">
+ <div class="eyebrow"><i></i> ETHICAL CYBERSECURITY TRAINING</div>
+ <h1>Learn to think like a<br><span>security professional.</span></h1>
+ <p>Build real security knowledge in a safe practice environment. Learn, experiment and defend — one challenge at a time.</p>
+ <div class="hero-actions"><a class="primary" href="#paths">Explore learning paths ↗</a><a class="secondary" href="#terminal">Open practice terminal</a></div>
+ <div class="hero-stats"><div><b>03</b><small>Learning levels</small></div><div><b>100%</b><small>Safe simulations</small></div><div><b>∞</b><small>Room to learn</small></div></div>
+ <div class="hero-art"><div class="orb"></div><div class="code-window"><div class="window-head"><span></span><span></span><span></span><label>cyberlab — training console</label></div><div class="code-lines"><p><em>student@cyberlab</em>:~$ start-learning</p><p class="muted">Loading ethical hacking environment...</p><p><strong>✓</strong> Isolated simulation ready</p><p><strong>✓</strong> Learning modules loaded</p><p><strong>✓</strong> CTF sandbox available</p><p class="prompt">student@cyberlab:~$ <b class="cursor">▌</b></p></div></div></div>
+</section>
+<section class="notice"><b>Learning safely matters.</b> All practical exercises on this site are simulated or use deliberately provided training examples. Only test systems you own or have explicit permission to assess.</section>
+<section id="paths" class="section"><div class="section-head"><div><div class="eyebrow">YOUR LEARNING JOURNEY</div><h2>Choose your path<span>.</span></h2></div><p>Start with the fundamentals or build on the skills you already have.</p></div>
+ <div class="cards">
+  <article class="path-card"><div class="card-icon green">⌁</div><div class="tag">LEVEL 01 · FOUNDATION</div><h3>Beginner</h3><p>Understand the internet, operating systems, passwords and the foundations of digital safety.</p><ul><li>Networking essentials</li><li>Linux command basics</li><li>Password hygiene</li></ul><button class="text-button" data-lesson="beginner">Start learning ↗</button></article>
+  <article class="path-card featured"><div class="card-icon blue">◈</div><div class="tag">LEVEL 02 · PRACTITIONER</div><h3>Intermediate</h3><p>Explore web security concepts, encryption, threat modelling and defensive testing.</p><ul><li>HTTP and browser security</li><li>Encryption concepts</li><li>Secure coding principles</li></ul><button class="text-button" data-lesson="intermediate">Start learning ↗</button></article>
+  <article class="path-card"><div class="card-icon purple">⌬</div><div class="tag">LEVEL 03 · SPECIALIST</div><h3>Advanced</h3><p>Develop a defender's mindset with security reviews, incident response and lab-based analysis.</p><ul><li>Threat modelling</li><li>Log analysis</li><li>Incident response</li></ul><button class="text-button" data-lesson="advanced">Start learning ↗</button></article>
+ </div>
+</section>
+<section id="terminal" class="section terminal-section"><div class="section-head"><div><div class="eyebrow">HANDS-ON PRACTICE</div><h2>Training terminal<span>.</span></h2></div><p>A simulated command line. Commands run only inside this page — not on your computer or a remote system.</p></div>
+ <div class="terminal"><div class="terminal-title"><span>●</span> CYBERLAB SIMULATOR <small>SAFE MODE</small></div><div id="terminalOutput" class="terminal-output"><p>Welcome to CyberLab's simulated terminal.</p><p>Type <b>help</b> to see the available practice commands.</p></div><form id="terminalForm"><label>student@cyberlab:~$</label><input id="terminalInput" autocomplete="off" spellcheck="false" aria-label="Terminal command" placeholder="try: help"><button>RUN ↵</button></form></div>
+</section>
+<section id="challenges" class="section"><div class="section-head"><div><div class="eyebrow">CAPTURE THE FLAG</div><h2>Test your knowledge<span>.</span></h2></div><p>Short, safe challenges that reward understanding rather than attacking real systems.</p></div>
+ <div class="challenge-grid">
+  <article class="challenge"><div class="challenge-top"><span class="pill">CRYPTO · EASY</span><span>+100 XP</span></div><h3>Caesar's secret</h3><p>A message was shifted three letters forward. Decode <code>FDW</code> by shifting each letter back three places.</p><button class="outline challenge-btn" data-answer="cat" data-id="caesar">Submit flag</button><div class="answer-row"><input aria-label="Your answer" placeholder="Enter decoded word"><span class="feedback"></span></div></article>
+  <article class="challenge"><div class="challenge-top"><span class="pill blue-pill">SECURITY · EASY</span><span>+100 XP</span></div><h3>Spot the weak password</h3><p>Which is the strongest password choice? A) password123 B) qwerty2026 C) a unique long passphrase.</p><button class="outline challenge-btn" data-answer="c" data-id="password">Submit flag</button><div class="answer-row"><input aria-label="Your answer" placeholder="Enter A, B or C"><span class="feedback"></span></div></article>
+ </div>
+</section>
+<section id="lessons" class="section lesson-panel"><div class="eyebrow">QUICK LESSON</div><h2 id="lessonTitle">Cybersecurity starts with curiosity.</h2><p id="lessonText">Choose a learning path above to open its first lesson. A good security professional understands how systems work, identifies risks responsibly, and helps make technology safer.</p><div id="lessonPoints" class="lesson-points"><span>01 · Learn the fundamentals</span><span>02 · Practise in a sandbox</span><span>03 · Protect real people</span></div></section>
+</main>
+<footer><a class="brand" href="#">⌘ CYBER<span>LAB</span></a><p>Learn responsibly. Practise safely. Defend confidently.</p><span>© 2026 CyberLab Academy</span></footer>
+<div id="authModal" class="modal hidden"><div class="modal-box"><button class="close" id="closeModal">×</button><div class="eyebrow">YOUR LEARNING ACCOUNT</div><h2 id="authTitle">Welcome back.</h2><p class="modal-copy">Create a free account to track your learning progress. Your email is used for your account only.</p><div class="tabs"><button class="active" data-mode="login">Sign in</button><button data-mode="register">Register</button></div><form id="authForm"><div id="usernameWrap" class="hidden"><label>Username</label><input name="username" minlength="3" maxlength="24" placeholder="cyberstudent"></div><label>Email</label><input name="email" type="email" required placeholder="you@example.com"><label>Password</label><input name="password" type="password" minlength="10" required placeholder="At least 10 characters"><button class="primary full">Continue</button><p id="authMessage" class="form-message"></p></form></div></div>
+<div id="adminModal" class="modal hidden"><div class="modal-box admin-box"><button class="close" id="closeAdmin">×</button><div class="eyebrow">SITE OWNER</div><h2>Admin analytics.</h2><p class="modal-copy">Enter your private admin key. Visitor analytics are disclosed in the site's privacy notice.</p><form id="adminForm"><label>Admin key</label><input name="key" type="password" required><button class="primary full">Open dashboard</button><p id="adminMessage" class="form-message"></p></form><div id="adminData" class="hidden"></div></div></div>
+<div class="privacy"><span>Privacy notice: this demo records page visits and learning activity. It does not collect IP addresses, precise location, device identifiers or passwords for analytics.</span><button id="adminLink">Owner access</button></div>
+<script src="/app.js"></script>
+</body></html>
